@@ -1,0 +1,128 @@
+body {
+  display: flex;
+  flex-direction: column;
+}
+h1 {
+  text-align: center;
+}
+h2 {
+  text-align: center;
+  font-family: "Mountains of Christmas";
+}
+header {
+  background-image: url(img/snow_winter_trees.jpg);
+  background-size: contain;
+}
+main > aside {
+  display: none;
+}
+main > #Träd{
+  display: none;
+}
+
+nav {
+  border: 3px, solid, black;
+  img {
+    border: 3px, solid, black;
+    display: flex;
+    margin: 6px;
+    padding: 4px;
+    align-items: center;
+    justify-self: center;
+    flex-direction: column;
+    max-width: auto;
+    max-height: 20px;
+    height: 30%;
+  }
+}
+
+footer {
+  text-align: center;
+}
+
+@media screen and (min-width: 641px) and (max-width: 1007px) {
+  header {
+    background-position: center;
+    background-size: cover;
+  }
+
+  nav {
+    border: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  main {
+    display: flex;
+    flex-direction: row;
+    #Träd {
+      display: none;
+    }
+    aside {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      img,
+      a {
+        margin: 7px;
+      }
+      img {
+        padding: 5px;
+        border: solid black 3px;
+        max-width: auto;
+        max-height: 20px;
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 1008px) {
+  header {
+    background-position: center;
+    background-size: cover;
+  }
+
+  nav {
+    border: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  main {
+    display: flex;
+    flex-direction: row;
+      p{
+      margin: 50px;
+      }
+      #Träd{
+        display: flex;
+        border: solid black 4px;
+        img{
+        max-width: 50%;
+        max-height: auto;
+        }
+    
+      }
+      aside {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        img,
+        a {
+          margin: 7px;
+        }
+        img {
+          padding: 5px;
+          border: solid black 3px;
+          max-width: auto;
+          max-height: 20px;
+        }
+      }
+    }
+  
+
+}
